@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — Classes
 
 <!-- AGENTS-GENERATED:START overview -->
 ## Overview
-PHP source of the `nr_scheduler` TYPO3 extension: base classes that other Netresearch extensions build scheduler tasks on. No controllers, no Extbase domain models, no ViewHelpers — this is a library of abstract classes, field types, validators, and traits.
+PHP source of the `nr_scheduler` TYPO3 extension: base classes that other Lufox extensions build scheduler tasks on. No controllers, no Extbase domain models, no ViewHelpers — this is a library of abstract classes, field types, validators, and traits.
 <!-- AGENTS-GENERATED:END overview -->
 
 <!-- AGENTS-GENERATED:START filemap -->

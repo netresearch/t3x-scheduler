@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-scheduler.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -33,7 +33,7 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * the mail delivery path, which moved from the removed MailMessage::send() to
  * MailerInterface::send() in TYPO3 v14.
  *
- * @author  Netresearch DTT GmbH <info@netresearch.de>
+ * @author  Lufox Digital GmbH <info@lufox.de>
  * @license GPL-3.0-or-later
  *
  * @see    https://www.netresearch.de

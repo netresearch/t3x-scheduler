@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — workflows
 
 <!-- AGENTS-GENERATED:START overview -->
 ## Overview
-Every workflow here is a thin caller of a centralized reusable workflow in `netresearch/typo3-ci-workflows` or `netresearch/.github`. Repo-local logic is the exception, not the rule — change behavior upstream in the reusable, not by inlining steps here.
+Every workflow here is a thin caller of a centralized reusable workflow in `lufox-digital/typo3-ci-workflows` or `lufox-digital/.github`. Repo-local logic is the exception, not the rule — change behavior upstream in the reusable, not by inlining steps here.
 <!-- AGENTS-GENERATED:END overview -->
 
 <!-- AGENTS-GENERATED:START filemap -->
@@ -15,7 +15,7 @@ Every workflow here is a thin caller of a centralized reusable workflow in `netr
 |------|---------|
 | `ci.yml` | Extension test matrix (PHP 8.2-8.6 × TYPO3 ^13.4/^14.3, SQLite functionals, fractor) — a per-extension file, intentional drift (as is `release.yml`) |
 | `checks.yml` | Security/quality jobs + `All security checks` gate — byte-identical and drift-enforced across all typo3-extensions |
-| `check-template-drift.yml` | Fails when a file governed by the `typo3-extension` template of `netresearch/.github` differs from it; `.github/template.yaml` lists `ci.yml` and `release.yml` as intentional drift |
+| `check-template-drift.yml` | Fails when a file governed by the `typo3-extension` template of `lufox-digital/.github` differs from it; `.github/template.yaml` lists `ci.yml` and `release.yml` as intentional drift |
 | `harness-verify.yml` | Agent-harness consistency check via `Build/Scripts/verify-harness.sh` |
 | `release.yml` / `republish.yml` | TER/Packagist release and re-publish of a tag |
 | `dco.yml`, `labeler.yml`, `community.yml`, `auto-merge-deps.yml` | DCO check, PR labeling, stale/lock/greetings, dependency auto-merge |
@@ -54,7 +54,7 @@ There is no local runner for the reusable-workflow jobs themselves — push to a
 <!-- AGENTS-GENERATED:START checklist -->
 ## PR/commit checklist
 - [ ] New checks.yml job also added to `gate.needs`
-- [ ] Reusable inputs match its current contract (check the reusable in netresearch/typo3-ci-workflows or netresearch/.github)
+- [ ] Reusable inputs match its current contract (check the reusable in lufox-digital/typo3-ci-workflows or lufox-digital/.github)
 - [ ] Permissions block minimal, no `secrets: inherit`
 - [ ] zizmor/actionlint pass (zizmor runs in CI and is required)
 - [ ] No extension-specific config added to the drift-enforced `checks.yml`
@@ -68,7 +68,7 @@ There is no local runner for the reusable-workflow jobs themselves — push to a
 
 <!-- AGENTS-GENERATED:START help -->
 ## When stuck
-- The reusable workflows live in https://github.com/netresearch/typo3-ci-workflows and https://github.com/netresearch/.github — read the called workflow before changing a caller.
+- The reusable workflows live in https://github.com/lufox-digital/typo3-ci-workflows and https://github.com/lufox-digital/.github — read the called workflow before changing a caller.
 - GitHub Actions reference: https://docs.github.com/en/actions
 - The long comments inside `checks.yml` explain the gate and merge-queue traps — read them before touching required checks.
 <!-- AGENTS-GENERATED:END help -->

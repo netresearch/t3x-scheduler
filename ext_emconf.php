@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-scheduler.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -15,8 +15,8 @@ $EM_CONF['nr_scheduler'] = [
     'description'    => 'Extends the TYPO3 scheduler extension with additional functions.',
     'category'       => 'plugin',
     'author'         => 'Rico Sonntag',
-    'author_email'   => 'rico.sonntag@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_email'   => 'rico.sonntag@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
     'state'          => 'stable',
     'version'        => '2.0.1',
     'constraints'    => [

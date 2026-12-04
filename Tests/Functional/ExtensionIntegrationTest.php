@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-scheduler.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -29,7 +29,7 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * TYPO3 v12 code could not survive: TYPO3\CMS\Scheduler\Task\Enumeration\Action was
  * removed, so the additional field provider used to fail at autoload time.
  *
- * @author  Netresearch DTT GmbH <info@netresearch.de>
+ * @author  Lufox Digital GmbH <info@lufox.de>
  * @license GPL-3.0-or-later
  *
  * @see    https://www.netresearch.de

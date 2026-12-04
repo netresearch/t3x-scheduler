@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -14,7 +14,7 @@
 
 ### How to Report
 
-Use [GitHub Security Advisories](https://github.com/netresearch/t3x-scheduler/security/advisories/new) to report vulnerabilities privately.
+Use [GitHub Security Advisories](https://github.com/lufox-digital/t3x-scheduler/security/advisories/new) to report vulnerabilities privately.
 
 ### What to Include
 
@@ -46,7 +46,7 @@ This policy covers the code of the `nr_scheduler` TYPO3 extension (Composer pack
 
 ## Security Expectations
 
-What the extension protects and what it does not, its trust boundaries and the argument for how common weaknesses are countered are described in [docs/SECURITY-ASSURANCE.md](https://github.com/netresearch/t3x-scheduler/blob/main/docs/SECURITY-ASSURANCE.md).
+What the extension protects and what it does not, its trust boundaries and the argument for how common weaknesses are countered are described in [docs/SECURITY-ASSURANCE.md](https://github.com/lufox-digital/t3x-scheduler/blob/main/docs/SECURITY-ASSURANCE.md).
 
 ## Safe Harbor
 
