@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-scheduler.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -28,10 +28,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * Tests the field builders. These render through TYPO3Fluid\Fluid\Core\ViewHelper\TagBuilder,
  * which TYPO3 v14 ships as Fluid 5, so the produced markup is what pins that dependency.
  *
- * @author  Netresearch DTT GmbH <info@netresearch.de>
+ * @author  Lufox Digital GmbH <info@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 final class FieldRenderingTest extends UnitTestCase
 {

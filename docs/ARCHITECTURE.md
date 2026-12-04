@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Architecture
 
 Agent-facing component map of `netresearch/nr-scheduler` (extension key `nr_scheduler`). Facts verified against the tree on 2026-08-19; when in doubt, the code wins.
 
 ## System Overview
 
-The extension is a library, not an application: it ships abstract base classes that other Netresearch TYPO3 extensions extend to build scheduler tasks with typed, validated additional fields. There are no controllers, routes, database tables, or frontend plugins. Everything runs inside the TYPO3 backend scheduler module context on TYPO3 ^13.4 / ^14.3, PHP ^8.2.
+The extension is a library, not an application: it ships abstract base classes that other Lufox TYPO3 extensions extend to build scheduler tasks with typed, validated additional fields. There are no controllers, routes, database tables, or frontend plugins. Everything runs inside the TYPO3 backend scheduler module context on TYPO3 ^13.4 / ^14.3, PHP ^8.2.
 
 ## Components
 

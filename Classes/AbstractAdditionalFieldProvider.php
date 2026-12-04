@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-scheduler.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -34,11 +34,11 @@ use TYPO3\CMS\Scheduler\Task\AbstractTask;
 /**
  * Abstract additional field provider.
  *
- * @author  Axel Seemann <axel.seemann@netresearch.de>
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Axel Seemann <axel.seemann@lufox.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  *
  * @deprecated since 2.0.0, will be removed together with TYPO3 v14 support. This class
  *             wraps \TYPO3\CMS\Scheduler\AbstractAdditionalFieldProvider, which TYPO3
