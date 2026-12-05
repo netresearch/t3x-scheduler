@@ -19,10 +19,10 @@ use Netresearch\NrScheduler\Validators\AbstractValidator;
 /**
  * Validator that always rejects, used to exercise the validation error path.
  *
- * @author  Netresearch DTT GmbH <info@netresearch.de>
+ * @author  Lufox Digital GmbH <info@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class RejectingValidator extends AbstractValidator
 {

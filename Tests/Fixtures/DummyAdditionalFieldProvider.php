@@ -21,10 +21,10 @@ use Netresearch\NrScheduler\Fields\TextField;
 /**
  * Concrete additional field provider used to exercise the abstract base provider.
  *
- * @author  Netresearch DTT GmbH <info@netresearch.de>
+ * @author  Lufox Digital GmbH <info@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  *
  * @deprecated since 2.0.0, shares the lifetime of AbstractAdditionalFieldProvider, which
  *             TYPO3 removes in v15.0. Kept only to test that class while it is supported.

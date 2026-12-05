@@ -21,10 +21,10 @@ use Netresearch\NrScheduler\AbstractTask;
  * Concrete task used to exercise the reporting and context gating behaviour of
  * the abstract base task.
  *
- * @author  Netresearch DTT GmbH <info@netresearch.de>
+ * @author  Lufox Digital GmbH <info@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class DummyTask extends AbstractTask
 {
