@@ -26,10 +26,10 @@ use TYPO3\CMS\Scheduler\SchedulerManagementAction;
  * private $currentAction property the controller assigns while dispatching. Writing the
  * property directly therefore works on both supported core versions.
  *
- * @author  Netresearch DTT GmbH <info@netresearch.de>
+ * @author  Lufox Digital GmbH <info@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 trait SchedulerManagementActionTrait
 {
